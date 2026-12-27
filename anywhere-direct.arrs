@@ -119092,3 +119092,10 @@ routing = 1
 2, zzzyyy.com
 2, zzzzaaaa.com
 2, zzzzzz.me
+
+# custom direct domains added by user
+2, bochk.com
+2, hsbc.com.hk
+2, hsbc.com
+2, wise.com
+2, transferwise.com
