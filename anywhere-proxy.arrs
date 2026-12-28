@@ -22,3 +22,8 @@ routing = 1
 2, mask.icloud.com
 2, mask-api.icloud.com
 2, mask-h2.icloud.com
+2, github.io
+2, githubassets.com
+2, github.dev
+2, githubcopilot.com
+2, githubstatus.com
