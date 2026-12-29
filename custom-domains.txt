@@ -361,3 +361,5 @@ boc.cn
 spdb.com.cn
 cmbc.com.cn
 hxb.com.cn
+bankcomm.cn
+bankcomm.com
