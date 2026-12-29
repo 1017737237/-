@@ -357,7 +357,6 @@ zeekstudio.com
 abchina.com.cn
 id6.me
 icbc.com.cn
-bankcomm.cn
 boc.cn
 spdb.com.cn
 cmbc.com.cn
